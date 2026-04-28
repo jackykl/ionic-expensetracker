@@ -1,0 +1,18 @@
+{
+  "name": "HK Expense Tracker",
+  "short_name": "HK Expense",
+  "description": "Ionic + Vanilla JS 香港記賬 PWA，金額以 HK$ 顯示與結算。",
+  "theme_color": "#0f766e",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "./",
+  "start_url": "./index.html",
+  "icons": [
+    {
+      "src": "appicon.png",
+      "type": "image/png",
+      "sizes": "500x500"
+    }
+  ]
+}
